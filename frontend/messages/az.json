@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "home": "Ana səhifə",
+    "marketplace": "Bazar",
+    "about": "Haqqında",
+    "contact": "Əlaqə",
+    "login": "Daxil ol",
+    "register": "Qeydiyyat",
+    "dashboard": "İdarə paneli",
+    "cart": "Səbət",
+    "orders": "Sifarişlər",
+    "chat": "Söhbət",
+    "profile": "Profil",
+    "logout": "Çıxış",
+    "admin": "Admin",
+    "farmer": "Fermer paneli"
+  },
+  "hero": {
+    "title": "Təzə məhsul. Planetə dost.",
+    "subtitle": "EcoTrace ekoloji şüurlu istehlakçıları Azərbaycanın təsdiqlənmiş ekoloji fermerları ilə birləşdirir.",
+    "cta": "Bazara bax",
+    "secondary": "EcoTrace haqqında"
+  },
+  "marketplace": {
+    "title": "Ekoloji bazar",
+    "search": "Məhsul axtar...",
+    "filter": "Filtrlər",
+    "ecoScore": "Eko bal",
+    "addToCart": "Səbətə əlavə et",
+    "viewDetails": "Ətraflı",
+    "noResults": "Məhsul tapılmadı"
+  },
+  "product": {
+    "ecoTransparency": "Eko şəffaflıq",
+    "production": "İstehsal üsulu",
+    "chemicals": "Kimyəvi istifadə",
+    "sustainability": "Dayanıqlılıq",
+    "packaging": "Qablaşdırma",
+    "origin": "Ferma mənşəyi",
+    "harvest": "Yığım tarixi",
+    "notes": "Ekoloji qeydlər",
+    "reviews": "Rəylər",
+    "farmer": "Fermer ilə tanış olun"
+  },
+  "auth": {
+    "loginTitle": "Xoş gəldiniz",
+    "registerTitle": "Farmerİsland-a qoşulun",
+    "email": "E-poçt",
+    "password": "Şifrə",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "loginBtn": "Daxil ol",
+    "registerBtn": "Hesab yarat",
+    "noAccount": "Hesabınız yoxdur?",
+    "hasAccount": "Artıq hesabınız var?"
+  },
+  "cart": {
+    "title": "Səbətiniz",
+    "empty": "Səbətiniz boşdur",
+    "checkout": "Ödənişə keç",
+    "total": "Cəmi",
+    "subtotal": "Ara cəmi",
+    "shipping": "Çatdırılma"
+  },
+  "checkout": {
+    "title": "Ödəniş",
+    "address": "Çatdırılma ünvanı",
+    "notes": "Sifariş qeydləri",
+    "placeOrder": "Sifariş ver (Demo)",
+    "success": "Sifariş uğurla yerləşdirildi!"
+  },
+  "dashboard": {
+    "welcome": "Xoş gəlmisiniz",
+    "consumer": "İstehlakçı paneli",
+    "farmer": "Fermer paneli",
+    "admin": "Admin paneli"
+  },
+  "common": {
+    "loading": "Yüklənir...",
+    "error": "Xəta baş verdi",
+    "save": "Saxla",
+    "cancel": "Ləğv et",
+    "delete": "Sil",
+    "edit": "Redaktə",
+    "back": "Geri",
+    "language": "Dil"
+  }
+}

@@ -1,0 +1,4 @@
+# Production: MySQL (set SPRING_PROFILES_ACTIVE=prod)
+spring:
+  flyway:
+    enabled: true

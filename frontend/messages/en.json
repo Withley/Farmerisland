@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "cart": "Cart",
+    "orders": "Orders",
+    "chat": "Chat",
+    "profile": "Profile",
+    "logout": "Logout",
+    "admin": "Admin",
+    "farmer": "Farmer Hub"
+  },
+  "hero": {
+    "title": "Farm Fresh. Planet Friendly.",
+    "subtitle": "EcoTrace connects eco-conscious consumers with verified ecological farmers across Azerbaijan.",
+    "cta": "Explore Marketplace",
+    "secondary": "Learn About EcoTrace"
+  },
+  "marketplace": {
+    "title": "Ecological Marketplace",
+    "search": "Search products...",
+    "filter": "Filters",
+    "ecoScore": "Eco Score",
+    "addToCart": "Add to Cart",
+    "viewDetails": "View Details",
+    "noResults": "No products found"
+  },
+  "product": {
+    "ecoTransparency": "Eco Transparency",
+    "production": "Production Method",
+    "chemicals": "Chemical Usage",
+    "sustainability": "Sustainability",
+    "packaging": "Packaging",
+    "origin": "Farm Origin",
+    "harvest": "Harvest Date",
+    "notes": "Ecology Notes",
+    "reviews": "Reviews",
+    "farmer": "Meet the Farmer"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "registerTitle": "Join Farmerİsland",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "loginBtn": "Sign in",
+    "registerBtn": "Create account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "checkout": "Proceed to Checkout",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "address": "Shipping address",
+    "notes": "Order notes",
+    "placeOrder": "Place Order (Demo)",
+    "success": "Order placed successfully!"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "consumer": "Consumer Dashboard",
+    "farmer": "Farmer Dashboard",
+    "admin": "Admin Dashboard"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "language": "Language"
+  }
+}
